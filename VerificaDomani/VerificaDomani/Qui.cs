@@ -8,5 +8,9 @@ namespace VerificaDomani
 {
     internal class Qui
     {
+        public void Ciao()
+        {
+            Console.WriteLine("Ciao");
+        }
     }
 }
